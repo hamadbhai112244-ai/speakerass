@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fix My Speakers: A Complete Guide to Better Sound Quality</title>
+<meta name="description" content="Learn why your speakers sound muffled, quiet or distorted and how to fix them with safe troubleshooting, cleaning tips and online speaker tools.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B1B3A;--blue:#2563EB;--cyan:#06B6D4;--bg:#F5F8FF;--ink:#1E293B;--mute:#5B6B85;--line:#DCE5F5;--card:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.75;font-size:17px}
+h1,h2,h3,.logo{font-family:Sora,Inter,sans-serif;color:var(--navy);line-height:1.2}
+a{color:var(--blue);font-weight:600}
+a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 28px}
+header{background:var(--navy);position:sticky;top:0;z-index:20}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px;white-space:nowrap}
+.logo{color:#fff;font-weight:800;font-size:1.25rem;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:grid;place-items:center;font-style:normal;font-size:1rem}
+.nav nav{display:flex;gap:26px;overflow-x:auto;scrollbar-width:none}
+.nav nav a{color:#C9D6F2;font-weight:500;font-size:.95rem;text-decoration:none}
+.nav nav a:hover{color:#fff}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--blue),var(--cyan));color:#fff;text-decoration:none;font-weight:600;padding:12px 24px;border-radius:999px;font-size:.95rem;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(37,99,235,.35);color:#fff}
+.hero{background:radial-gradient(900px 400px at 85% 0,rgba(6,182,212,.28),transparent),linear-gradient(160deg,var(--navy),#12306B);color:#fff;padding:84px 0 96px}
+.hero .wrap{display:grid;grid-template-columns:1.4fr .8fr;gap:48px;align-items:center}
+.hero h1{color:#fff;font-size:clamp(2rem,4.6vw,3.4rem);font-weight:800;margin-bottom:22px}
+.hero p{color:#D5E0F7;margin-bottom:16px;max-width:68ch}
+.hero p a{color:#7DE3F4;border-bottom:2px solid #7DE3F4;text-decoration:none}
+.hero .btn{margin-top:14px}
+.wave{display:flex;align-items:center;justify-content:center;gap:8px;height:240px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:28px}
+.wave b{width:10px;border-radius:6px;background:linear-gradient(var(--cyan),var(--blue));animation:eq 1.4s ease-in-out infinite}
+.wave b:nth-child(1){height:30%}.wave b:nth-child(2){height:60%;animation-delay:.15s}.wave b:nth-child(3){height:90%;animation-delay:.3s}.wave b:nth-child(4){height:55%;animation-delay:.45s}.wave b:nth-child(5){height:75%;animation-delay:.6s}.wave b:nth-child(6){height:35%;animation-delay:.75s}
+@keyframes eq{50%{transform:scaleY(.45)}}
+@media(prefers-reduced-motion:reduce){.wave b{animation:none}html{scroll-behavior:auto}}
+main{padding:20px 0 80px}
+section{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:44px 48px;margin-top:32px;box-shadow:0 12px 34px rgba(11,27,58,.05)}
+section h2{font-size:clamp(1.5rem,3vw,2.1rem);margin-bottom:18px;padding-left:16px;border-left:5px solid var(--blue)}
+section h3{font-size:1.15rem;margin:26px 0 8px}
+section p{margin-bottom:14px;max-width:90ch}
+.tbl{overflow-x:auto;margin:20px 0;border-radius:16px;border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;min-width:640px}
+th{background:var(--navy);color:#fff;text-align:left;padding:14px 18px;font-family:Sora,sans-serif;font-size:.95rem}
+td{padding:14px 18px;border-top:1px solid var(--line)}
+tr:nth-child(even) td{background:#F5F8FF}
+td:first-child{font-weight:600;color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:18px}
+.grid div{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:22px}
+.grid h3{margin-top:0}
+.grid p{font-size:.97rem;margin:0}
+ol.steps{list-style:none;counter-reset:s;margin-top:10px}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 18px 60px;max-width:90ch}
+ol.steps li:before{content:counter(s);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--cyan));color:#fff;font-weight:700;display:grid;place-items:center;font-family:Sora,sans-serif}
+ul.ticks{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;margin:14px 0}
+ul.ticks li{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px 18px 14px 48px;position:relative}
+ul.ticks li:before{content:"✓";position:absolute;left:16px;color:var(--cyan);font-weight:800}
+.note{background:linear-gradient(135deg,#EAF2FF,#E6FAFD);border-radius:18px;padding:20px 24px;margin-top:16px}
+details{border:1px solid var(--line);border-radius:14px;margin-bottom:12px;background:var(--bg)}
+summary{cursor:pointer;padding:16px 20px;font-weight:600;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";color:var(--blue);font-size:1.3rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{padding:0 20px 16px;margin:0}
+.concl{background:linear-gradient(160deg,var(--navy),#12306B)}
+.concl h2{color:#fff;border-color:var(--cyan)}.concl p{color:#D5E0F7}
+footer{background:var(--navy);color:#C9D6F2;padding:56px 0 28px}
+.fgrid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px}
+footer h4{color:#fff;font-family:Sora,sans-serif;margin-bottom:14px}
+footer a{color:#C9D6F2;text-decoration:none;font-weight:400;display:block;margin-bottom:8px}
+footer a:hover{color:#fff}
+.soc{display:flex;gap:12px;margin-top:18px}
+.soc a{width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;margin:0;transition:background .2s,transform .2s}
+.soc a:hover{background:linear-gradient(135deg,var(--blue),var(--cyan));transform:translateY(-3px)}
+.soc svg{width:20px;height:20px;fill:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:36px;padding-top:22px;font-size:.9rem;text-align:center}
+@media(max-width:860px){.hero .wrap,.fgrid{grid-template-columns:1fr}.wave{height:140px}.nav nav{display:none}section{padding:30px 22px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#top"><i>♪</i>Fix My Speakers</a>
+<nav><a href="#causes">Causes</a><a href="#home-fixes">Home Fixes</a><a href="#cleaner">Speaker Cleaner</a><a href="#devices">Devices</a><a href="#faq">FAQs</a></nav>
+<a class="btn" href="https://fixmyspeakertest.com/">Test Speakers</a>
+</div></header>
+
+<div class="hero" id="top"><div class="wrap">
+<div>
+<h1>Fix My Speakers: A Complete Guide to Better Sound Quality</h1>
+<p>Smartphones, computers, tablets, and other digital devices have become essential parts of everyday life. People use them to listen to music, watch videos, attend online meetings, play games, and communicate with friends and family. However, speaker problems can interrupt these activities and make even simple tasks frustrating. Sometimes the sound becomes distorted, quieter than usual, or completely disappears.</p>
+<p>This is where the search term <a href="https://fixmyspeakertest.com/">Fix My Speakers</a> becomes useful. People searching for this solution generally want to understand why their device speakers are not working correctly and how they can restore clear audio without immediately replacing their hardware.</p>
+<p>Whether you are experiencing low volume, muffled sound, crackling noises, or unexpected audio interruptions, understanding the possible causes can help you find the right solution. In this guide, we will explore common speaker problems, troubleshooting methods, online speaker-cleaning tools, device maintenance tips, and ways to improve overall sound quality.</p>
+<a class="btn" href="#causes">Start Troubleshooting</a>
+</div>
+<div class="wave" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+</div></div>
+
+<main><div class="wrap">
+
+<section id="meaning">
+<h2>What Does Fix My Speakers Mean?</h2>
+<p>Fix My Speakers refers to the process of identifying and resolving common audio problems affecting smartphones, computers, tablets, and other electronic devices.</p>
+<p>Sometimes speaker issues are caused by software settings rather than damaged hardware. Dust, dirt, moisture, incorrect volume configurations, outdated drivers, and temporary system errors can all affect sound performance.</p>
+<p>For example, a smartphone speaker may produce muffled audio because dust has accumulated around its speaker grille. Similarly, a computer may stop producing sound because the wrong audio output device has been selected.</p>
+<p>Before purchasing replacement speakers or visiting a repair shop, users can perform several basic troubleshooting steps. These methods may help restore normal audio functionality when the problem is not caused by serious hardware damage.</p>
+</section>
+
+<section id="causes">
+<h2>Common Reasons Why Your Speakers Are Not Working</h2>
+<p>Understanding the cause of a speaker problem is the first step toward fixing it. Different devices experience different audio issues, but several common factors can affect sound quality.</p>
+<div class="grid">
+<div><h3>Dust and dirt</h3><p>Dust and dirt accumulation is one of the most frequent reasons for muffled smartphone audio. Small particles can block speaker openings and reduce sound clarity over time.</p></div>
+<div><h3>Moisture exposure</h3><p>Water or excessive humidity can temporarily affect speaker performance, especially in devices that have been exposed to rain, spills, or damp environments.</p></div>
+<div><h3>Software problems</h3><p>Incorrect sound settings, outdated drivers, operating system errors, and application conflicts may prevent speakers from functioning properly.</p></div>
+<div><h3>Bluetooth confusion</h3><p>Bluetooth connections sometimes create confusion because audio may be directed to wireless headphones or another connected device instead of the built-in speaker.</p></div>
+<div><h3>Physical damage</h3><p>A device that has been dropped or exposed to excessive sound levels may develop distorted audio or permanent hardware problems.</p></div>
+</div>
+</section>
+
+<section id="home-fixes">
+<h2>Best Ways to Fix My Speakers at Home</h2>
+<p>There are several practical methods users can try before seeking professional assistance. The appropriate solution depends on the device and the type of audio problem.</p>
+<ol class="steps">
+<li><strong>Check the volume settings.</strong> Make sure the media volume is turned up and that the device is not muted. Some smartphones have separate controls for calls, notifications, and media playback.</li>
+<li><strong>Check the audio output settings.</strong> If your phone or computer is connected to Bluetooth headphones, a wireless speaker, or another audio accessory, disconnect it and test the built-in speakers again.</li>
+<li><strong>Restart the device.</strong> Temporary software errors can sometimes interfere with audio playback, and a restart may resolve them.</li>
+<li><strong>Inspect the speaker openings.</strong> If the sound remains unclear, look for visible dust. Use a clean, soft, dry brush to remove loose particles gently. Avoid inserting sharp objects into the speaker grille because they can damage delicate internal components.</li>
+<li><strong>Check drivers on a computer.</strong> For computer users, checking the audio driver and selecting the correct playback device can also resolve common sound problems.</li>
+</ol>
+</section>
+
+<section id="cleaner">
+<h2>What Is an Online Speaker Cleaner?</h2>
+<p>An online speaker cleaner is a web-based tool designed to play specific audio frequencies or sound patterns through a device's speaker.</p>
+<p>These tools are often searched for by smartphone users who notice muffled sound after their devices have been exposed to moisture or accumulated dirt.</p>
+<p>Some speaker-cleaning tools use particular sound frequencies to create speaker vibrations. These vibrations may help dislodge certain loose particles or moisture droplets near the speaker opening. If you want to try one, an <a href="https://YOUR-SECOND-LINK-HERE.com/">online speaker cleaner tool</a> can be a quick first step.</p>
+<p>However, an online speaker cleaner is not a guaranteed repair solution. It cannot remove deeply trapped dirt, repair damaged speaker components, or reverse serious water damage.</p>
+<div class="note">Users should follow the device manufacturer's recommendations and avoid excessively loud or prolonged audio playback.</div>
+
+<h3>Features to Look for in a Fix My Speakers Tool</h3>
+<p>People searching for online speaker repair solutions should understand what makes a useful audio tool.</p>
+<ul class="ticks">
+<li>A straightforward interface, so users can access the cleaning function without navigating complicated settings.</li>
+<li>Frequency selection for testing or experimenting with speaker output.</li>
+<li>Volume control, so playback levels can be adjusted instead of forcing extremely loud sounds.</li>
+<li>Mobile compatibility on supported smartphones, tablets, and desktop browsers.</li>
+<li>Privacy and security: prefer websites that do not request unnecessary permissions, personal information, or suspicious downloads simply to play an audio test.</li>
+</ul>
+</section>
+
+<section id="problems">
+<h2>Different Speaker Problems and Their Possible Solutions</h2>
+<div class="tbl"><table>
+<thead><tr><th>Speaker Problem</th><th>Possible Cause</th><th>Recommended Solution</th></tr></thead>
+<tbody>
+<tr><td>Low volume</td><td>Incorrect sound settings</td><td>Check media volume and output settings</td></tr>
+<tr><td>Muffled audio</td><td>Dust or moisture</td><td>Inspect speaker grille and follow manufacturer guidance</td></tr>
+<tr><td>No sound</td><td>Muted device or software issue</td><td>Check volume and restart the device</td></tr>
+<tr><td>Crackling sound</td><td>Hardware damage or audio distortion</td><td>Test at a moderate volume</td></tr>
+<tr><td>Bluetooth audio issue</td><td>Incorrect output selection</td><td>Disconnect unwanted Bluetooth devices</td></tr>
+<tr><td>Computer audio failure</td><td>Driver or playback issue</td><td>Check audio drivers and output device</td></tr>
+<tr><td>Uneven sound</td><td>Speaker obstruction or damage</td><td>Inspect and clean external openings carefully</td></tr>
+</tbody></table></div>
+<p>These solutions are general troubleshooting suggestions. If the problem continues, professional inspection may be necessary.</p>
+</section>
+
+<section id="cleaning">
+<h2>Step-by-Step Guide to Cleaning Your Smartphone Speakers</h2>
+<p>Keeping smartphone speakers clean can help maintain clear sound quality. However, cleaning should always be performed carefully to avoid damaging the device.</p>
+<ol class="steps">
+<li>Turn off your smartphone and disconnect any charging cables or audio accessories. This reduces the possibility of accidental damage during cleaning.</li>
+<li>Examine the speaker grille under good lighting. Look for visible dust, lint, or other particles around the openings.</li>
+<li>Use a soft, dry brush to remove loose debris gently. Avoid applying excessive pressure or pushing dirt further inside the device.</li>
+<li>If your phone has been exposed to water, follow the manufacturer's drying instructions. Keep the device in a dry, ventilated location and avoid using heat sources such as hair dryers.</li>
+<li>Once the device is ready, turn it on and play a short audio clip at a moderate volume. Compare the sound with its previous performance.</li>
+<li>If the speaker still produces distorted audio, arrange a professional inspection instead of attempting to open the device yourself.</li>
+</ol>
+</section>
+
+<section id="devices">
+<h2>How to Fix Speaker Problems on Different Devices</h2>
+<p>Speaker troubleshooting can vary depending on the type of device you use.</p>
+<div class="grid">
+<div><h3>Android smartphones</h3><p>Check media volume, Bluetooth connections, application permissions, and software updates. Inspect the speaker grille for visible debris and test audio through different applications.</p></div>
+<div><h3>iPhones</h3><p>Check the Silent Mode and volume settings, disconnect unwanted Bluetooth accessories, and inspect the speaker openings. If the problem continues, consult Apple's support guidance.</p></div>
+<div><h3>Windows computers</h3><p>Open the sound settings and confirm that the correct playback device is selected. Check the volume mixer and update or troubleshoot audio drivers when necessary.</p></div>
+<div><h3>Mac computers</h3><p>Review the Sound settings, select the appropriate output device, and disconnect unwanted audio accessories. Restarting the computer may also resolve temporary software issues.</p></div>
+<div><h3>Tablets</h3><p>Check volume levels, application settings, Bluetooth connections, and speaker openings. If the device has suffered physical or water damage, professional assistance may be required.</p></div>
+</div>
+</section>
+
+<section id="tips">
+<h2>Important Tips to Maintain Better Speaker Performance</h2>
+<p>Regular maintenance can help reduce common audio problems and keep your device working properly.</p>
+<ul class="ticks">
+<li>Keep speaker openings free from visible dust and lint.</li>
+<li>Avoid exposing electronic devices to unnecessary moisture.</li>
+<li>Use moderate volume levels during extended listening sessions.</li>
+<li>Install official software and operating system updates.</li>
+<li>Avoid sharp objects when cleaning speaker grilles.</li>
+<li>Disconnect unused Bluetooth audio accessories.</li>
+<li>Use protective cases that do not block speaker openings.</li>
+<li>Seek professional help if distortion or audio failure continues.</li>
+</ul>
+<p>Following these simple habits can help protect your device and maintain a better listening experience.</p>
+</section>
+
+<section id="repair">
+<h2>When Should You Visit a Professional Repair Technician?</h2>
+<p>Not every speaker problem can be fixed with an online tool or basic troubleshooting. Sometimes the issue involves damaged hardware, internal connections, or liquid exposure.</p>
+<p>If your speaker produces continuous crackling noises, stops working completely, or remains distorted after basic troubleshooting, professional inspection is recommended.</p>
+<p>You should also avoid opening your smartphone or computer without the necessary experience. Modern electronic devices contain delicate components that can be damaged through improper handling.</p>
+<p>A qualified technician can examine the speaker, test internal connections, identify hardware faults, and recommend an appropriate repair.</p>
+<p>Professional assistance is especially important when a device has suffered significant water damage or physical impact.</p>
+</section>
+
+<section id="benefits">
+<h2>Benefits and Limitations of Online Speaker Cleaning Tools</h2>
+<p>Online speaker-cleaning tools are convenient because they can be accessed through a browser without necessarily installing additional applications. They may also provide a simple way to test audio output and experiment with sound frequencies.</p>
+<p>However, their capabilities are limited. Sound vibrations may help with certain loose particles or small amounts of moisture near the speaker, but they cannot repair broken components or guarantee that internal debris will be removed.</p>
+<p>Users should treat these tools as basic audio utilities rather than complete speaker repair solutions.</p>
+</section>
+
+<section class="concl" id="conclusion">
+<h2>Conclusion</h2>
+<p>Fix My Speakers is a useful search term for anyone experiencing low volume, muffled sound, distorted audio, or other common speaker problems. Many audio issues are related to simple causes such as incorrect settings, Bluetooth connections, dust accumulation, or temporary software errors.</p>
+<p>By checking sound settings, restarting your device, inspecting speaker openings, and using appropriate troubleshooting methods, you may be able to restore normal audio performance.</p>
+<p>Online speaker-cleaning tools can provide an additional option for testing sound and potentially helping with minor moisture or loose debris. However, they cannot replace professional repairs when hardware damage is involved.</p>
+<p>The best approach is to identify the actual problem, use safe cleaning methods, and maintain your electronic devices regularly. These steps can help you enjoy clearer audio and avoid unnecessary repair expenses.</p>
+</section>
+
+<section id="faq">
+<h2>Frequently Asked Questions (FAQs)</h2>
+<details><summary>1. What is Fix My Speakers?</summary><p>Fix My Speakers refers to methods and tools used to identify and resolve audio problems on smartphones, computers, tablets, and other electronic devices.</p></details>
+<details><summary>2. Can an online speaker cleaner fix muffled sound?</summary><p>An online speaker cleaner may help dislodge some loose debris or moisture near the speaker opening through sound vibrations. However, it cannot guarantee a repair or fix damaged hardware.</p></details>
+<details><summary>3. Why is my phone speaker suddenly quiet?</summary><p>Your phone speaker may become quiet because of incorrect volume settings, Bluetooth connections, dust accumulation, software problems, or physical damage.</p></details>
+<details><summary>4. How can I clean my phone speaker safely?</summary><p>Turn off your device and use a clean, soft, dry brush to remove visible debris gently. Avoid sharp objects, excessive pressure, and liquids.</p></details>
+<details><summary>5. Does water damage affect speaker quality?</summary><p>Yes. Moisture can temporarily or permanently affect speaker performance. Follow the manufacturer's drying instructions and seek professional help if audio problems continue.</p></details>
+<details><summary>6. Can I fix my speakers without downloading an application?</summary><p>Yes. You can troubleshoot many speaker problems through your device settings, browser-based audio tools, and basic cleaning methods without installing additional applications.</p></details>
+<details><summary>7. Why does my speaker produce crackling sounds?</summary><p>Crackling can result from excessive volume, damaged speaker components, software issues, or audio interference. If it continues at moderate volume, consider professional inspection.</p></details>
+<details><summary>8. Are online speaker-cleaning websites safe?</summary><p>Many browser-based audio tools simply play sound through your device. However, choose reputable websites and avoid platforms that request unnecessary personal information, suspicious downloads, or unrelated permissions.</p></details>
+<details><summary>9. Can speaker-cleaning sounds remove dust?</summary><p>Sound vibrations may help loosen some particles near the speaker opening, but they cannot reliably remove deeply trapped dust or replace careful physical cleaning.</p></details>
+<details><summary>10. When should I replace my phone speaker?</summary><p>Speaker replacement may be necessary when professional testing confirms physical damage or a hardware failure that cannot be repaired through basic troubleshooting.</p></details>
+<details><summary>11. Does high volume damage smartphone speakers?</summary><p>Playing audio at very high levels for extended periods can contribute to distortion and potentially affect speaker performance. Moderate volume is generally a better choice.</p></details>
+<details><summary>12. Can I use Fix My Speakers tools on a computer?</summary><p>Yes. Browser-based audio tools may work on supported computers, provided the correct audio output device is selected and the browser can play sound.</p></details>
+</section>
+
+</div></main>
+
+<footer><div class="wrap">
+<div class="fgrid">
+<div><a class="logo" href="#top" style="margin-bottom:14px">Fix My Speakers</a><p>Simple, safe guides to restore clear, loud and distortion-free sound on every device.</p>
+<div class="soc">
+<a href="https://facebook.com/" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8s-1.4-.3-2.8-.3c-2.8 0-4.5 1.7-4.5 4.7v2.3H6.7v3.3h2.9V22z"/></svg></a>
+<a href="https://x.com/" aria-label="X" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M17.8 3h3l-6.6 7.6L22 21h-6l-4.7-6.1L5.9 21h-3l7.1-8.1L2.4 3h6.1l4.2 5.6zm-1 16.2h1.7L7.6 4.7H5.8z"/></svg></a>
+<a href="https://instagram.com/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M7.5 2h9A5.5 5.5 0 0122 7.5v9a5.5 5.5 0 01-5.5 5.5h-9A5.5 5.5 0 012 16.5v-9A5.5 5.5 0 017.5 2zm0 2A3.5 3.5 0 004 7.5v9A3.5 3.5 0 007.5 20h9a3.5 3.5 0 003.5-3.5v-9A3.5 3.5 0 0016.5 4zM12 7a5 5 0 110 10 5 5 0 010-10zm0 2a3 3 0 100 6 3 3 0 000-6zm5.2-3.2a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z"/></svg></a>
+<a href="https://youtube.com/" aria-label="YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21.6 7.2a2.5 2.5 0 00-1.8-1.8C18.200 5 12 5 12 5s-6.200 0-7.800.4A2.500 2.500 0 002.400 7.200C2 8.800 2 12 2 12s0 3.200.4 4.800a2.500 2.500 0 001.800 1.800C5.800 19 12 19 12 19s6.200 0 7.800-.4a2.500 2.500 0 001.800-1.800C22 15.200 22 12 22 12s0-3.200-.4-4.800zM10 15V9l5.200 3z"/></svg></a>
+<a href="https://linkedin.com/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4.500 8.500h3.800V21H4.500zM6.400 3a2.200 2.200 0 110 4.400 2.200 2.200 0 010-4.400zM10.500 8.500h3.600v1.700c.5-1 1.800-2 3.700-2 3.900 0 4.600 2.500 4.600 5.800V21h-3.800v-6.100c0-1.500 0-3.300-2-3.300s-2.300 1.600-2.300 3.200V21h-3.800z"/></svg></a>
+</div></div>
+<div><h4>Quick Links</h4><a href="#causes">Common Causes</a><a href="#home-fixes">Home Fixes</a><a href="#cleaner">Speaker Cleaner</a><a href="#faq">FAQs</a></div>
+<div><h4>Resources</h4><a href="https://fixmyspeakertest.com/">Fix My Speakers Tool</a><a href="#devices">Device Guides</a><a href="#tips">Maintenance Tips</a><a href="#repair">Professional Repair</a></div>
+</div>
+<div class="copy">© 2026 Fix My Speakers. All rights reserved.</div>
+</div></footer>
+</body>
+</html>
